@@ -100,7 +100,7 @@ p{margin:0 0 1rem}
 
 /* ---------- Hero ---------- */
 .hero{position:relative; overflow:hidden; background:var(--white)}
-.hero-grid{display:grid; grid-template-columns:1.05fr .95fr; gap:40px; align-items:center; padding:64px 0 54px}
+.hero-grid{display:grid; grid-template-columns:1.05fr .95fr; gap:40px; align-items:center; padding:48px 0 44px}
 .hero h1 span{color:var(--purple)}
 .hero .lead{margin:1rem 0 1.8rem}
 .hero-ctas{display:flex; gap:.9rem; flex-wrap:wrap; margin-bottom:1.3rem}
@@ -114,7 +114,7 @@ p{margin:0 0 1rem}
 
 /* ---------- Layered geometric shapes feature band (the wrap motif) ---------- */
 .shapes-band{position:relative; overflow:hidden; background:var(--purple-deepest); color:#fff}
-.shapes-band .wrap{position:relative; z-index:3; padding:76px 24px}
+.shapes-band .wrap{position:relative; z-index:3; padding:60px 24px}
 .shapes-band h2{color:#fff}
 .shapes-band .lead{color:#E7D6EE}
 /* distinct, separate shades — no gradient, hard-edged layered facets */
@@ -187,13 +187,16 @@ section{padding:72px 0}
 
 /* ---------- Service page layout ---------- */
 .page-hero{background:var(--purple-tint); position:relative; overflow:hidden}
-.page-hero .wrap{position:relative; z-index:2; padding:58px 24px 52px}
+.page-hero .wrap{position:relative; z-index:2; padding:46px 24px 40px}
 .page-hero .crumb{font-size:.85rem; color:var(--purple); font-weight:700; margin-bottom:.8rem}
 .page-hero .crumb a{color:var(--purple)}
 .page-hero h1{max-width:18ch}
 .page-hero .lead{margin-top:.6rem}
 .page-hero-grid{display:grid; grid-template-columns:1.3fr .7fr; gap:30px; align-items:center}
 .page-hero .otter-sm{max-height:260px; margin:0 auto; filter:drop-shadow(0 16px 24px rgba(60,25,75,.2))}
+/* flip an otter horizontally so it faces toward the section centre */
+img.flip{transform:scaleX(-1)}
+.hero-media .otter.flip{transform:scaleX(-1)}
 
 .content-grid{display:grid; grid-template-columns:1fr 330px; gap:50px; align-items:start}
 .prose h2{margin-top:1.6rem}
@@ -419,13 +422,13 @@ html,body{overflow-x:clip}
 @media(max-width:860px){.footer-otter .fo{display:none}}
 
 /* ---- small otter beside a section heading (faces the text) ---- */
-.sec-otter{display:flex;align-items:center;gap:26px;justify-content:center;margin-bottom:30px}
+.sec-otter{display:flex;align-items:center;gap:24px;justify-content:center;margin-bottom:22px}
 .sec-otter img{width:92px;height:auto;flex:0 0 auto;filter:drop-shadow(0 10px 16px rgba(60,25,75,.16))}
 .sec-otter .sec-head{text-align:left}
 @media(max-width:620px){.sec-otter{flex-direction:column;gap:12px}.sec-otter .sec-head{text-align:center}}
 
 /* ---- shapes band otter: SOLID foreground figure, facing the text (left) ---- */
-.shapes-band{min-height:360px;display:flex;align-items:center}
+.shapes-band{min-height:300px;display:flex;align-items:center}
 .shapes-band .band-otter{position:absolute;right:5%;bottom:0;width:300px;z-index:4;
   opacity:1;pointer-events:none;filter:drop-shadow(0 18px 30px rgba(0,0,0,.3));
   transform:scaleX(-1)}  /* flip so he faces LEFT toward the text */
@@ -447,9 +450,9 @@ html,body{overflow-x:clip}
 .form-otter img{width:124px;margin:0 auto;filter:drop-shadow(0 10px 16px rgba(60,25,75,.16))}
 
 /* ---- more generous spacing throughout ---- */
-section{padding:92px 0}
-.sec-head{margin-bottom:54px}
+section{padding:62px 0}
+.sec-head{margin-bottom:34px}
 .assure-row{gap:28px}
-.assure{padding:34px 28px}
+.assure{padding:28px 26px}
 .cards{gap:26px}
-@media(max-width:620px){section{padding:60px 0}.sec-head{margin-bottom:36px}}
+@media(max-width:620px){section{padding:44px 0}.sec-head{margin-bottom:26px}}

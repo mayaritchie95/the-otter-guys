@@ -108,7 +108,7 @@ PAGES['/'] = () => `
     </div>
     <div class="hero-media">
       <div class="hero-blob"></div>
-      <img class="otter" src="assets/mascot.webp" alt="The Otter Guys mascot holding a wrench">
+      <img class="otter flip" src="assets/mascot.webp" alt="The Otter Guys mascot holding a wrench">
     </div>
   </div>
 </div></section>
@@ -286,7 +286,7 @@ PAGES['/services'] = () => `
         <h1>Residential Plumbing, Heating &amp; Water Treatment</h1>
         <p class="lead">We focus on the equipment that keeps your home comfortable — and keep general plumbing available for everything else. Here's what we handle.</p>
       </div>
-      <div><img class="otter-sm" src="assets/otter_presenter.webp" alt=""></div>
+      <div><img class="otter-sm flip" src="assets/otter_presenter.webp" alt=""></div>
     </div>
   </div>
 </section>
@@ -323,7 +323,7 @@ PAGES['/water-heaters'] = () => `
         <a href="#tank">Tank Water Heaters</a><a href="#tankless">Tankless</a><a href="#brands">Brands We Service</a>
       </div>
     </div>
-    <div><img class="otter-sm" src="assets/otter_thumbsup.webp" alt=""></div>
+    <div><img class="otter-sm flip" src="assets/otter_thumbsup.webp" alt=""></div>
   </div></div>
 </section>
 
@@ -382,7 +382,7 @@ PAGES['/boilers'] = () => `
         <a href="#boilers">Boilers</a><a href="#infloor">In-Floor Heating</a><a href="#bbrands">Brands We Service</a>
       </div>
     </div>
-    <div><img class="otter-sm" src="assets/otter_explainer.webp" alt=""></div>
+    <div><img class="otter-sm flip" src="assets/otter_explainer.webp" alt=""></div>
   </div></div>
 </section>
 
@@ -442,7 +442,7 @@ PAGES['/water-treatment'] = () => `
         <a href="#softeners">Softeners</a><a href="#ro">Reverse Osmosis</a><a href="#filtration">Filtration</a><a href="#wbrands">Brands</a>
       </div>
     </div>
-    <div><img class="otter-sm" src="assets/otter_water.webp" alt="The Otter Guys mascot testing water"></div>
+    <div><img class="otter-sm flip" src="assets/otter_water.webp" alt="The Otter Guys mascot testing water"></div>
   </div></div>
 </section>
 
@@ -535,7 +535,7 @@ PAGES['/garage-heaters'] = () => `
       <h1>Garage &amp; Shop Unit Heater Service</h1>
       <p class="lead">Keep the garage or shop comfortable through an Alberta winter. We install and service gas-fired unit heaters and can work on most common brands.</p>
     </div>
-    <div><img class="otter-sm" src="assets/otter_thinker2.webp" alt=""></div>
+    <div><img class="otter-sm flip" src="assets/otter_thinker2.webp" alt=""></div>
   </div></div>
 </section>
 
@@ -600,7 +600,7 @@ PAGES['/about'] = () => `
       <h1>The people you'll actually meet</h1>
       <p class="lead">We started The Otter Guys to do home-service work the way we always wished it was done — unhurried, honest, and easy to have in your home.</p>
     </div>
-    <div><img class="otter-sm" src="assets/otter_presenter.webp" alt=""></div>
+    <div><img class="otter-sm flip" src="assets/otter_presenter.webp" alt=""></div>
   </div></div>
 </section>
 
@@ -660,7 +660,7 @@ PAGES['/service-areas'] = () => `
       <h1>Serving Red Deer &amp; nearby communities</h1>
       <p class="lead">Red Deer is home base. We also serve the surrounding communities below — and if you're near the edge of our area, just reach out and we'll confirm your address.</p>
     </div>
-    <div><img class="otter-sm" src="assets/otter_thinker2.webp" alt=""></div>
+    <div><img class="otter-sm flip" src="assets/otter_thinker2.webp" alt=""></div>
   </div></div>
 </section>
 

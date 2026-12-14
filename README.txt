@@ -33,10 +33,11 @@ ALREADY LIVE / REAL
   N. Malone and Jean Wilkening (lightly trimmed for length).
 - Founder story: reflects Cody's Red Deer apprenticeship and experience.
 - Headings, buttons, links and labels are set in title case.
-- The otter mascot appears throughout: a different pose on each page's
-  hero, a small footer mark, a subtle watermark in the feature band, and
-  a friendly touch beside the contact details. Swap the per-page poses in
-  content.js (assets/otter_*.webp) anytime.
+- The otter mascot appears throughout as a full-colour foreground figure,
+  always facing the text and never covering it: a different pose on each
+  page's hero, a footer mark, a figure in the feature band, and a touch
+  beside the contact details. Decorative dot-grids, rings and soft shapes
+  add background texture. Swap poses in content.js (assets/otter_*.webp).
 
 BEFORE LAUNCH — needs real info / wiring (see inline notes in the code)
 ----------------------------------------------------------------------

@@ -147,6 +147,8 @@ PAGES['/'] = () => `
 
 <!-- Priority service links -->
 <section class="section-tint">
+  <span class="bg-dots" style="top:40px;left:24px"></span>
+  <span class="bg-ring" style="width:120px;height:120px;top:60px;right:40px"></span>
   <div class="wrap">
     <div class="sec-head">
       <p class="eyebrow">What We Do</p>
@@ -200,6 +202,7 @@ PAGES['/'] = () => `
 <section class="shapes-band">
   <span class="facet f1"></span><span class="facet f2"></span>
   <span class="facet f3"></span><span class="facet f4"></span>
+  <span class="b-dots"></span><span class="b-ring"></span>
   <img class="band-otter" src="assets/mascot.webp" alt="">
   <div class="wrap">
     <div style="max-width:620px">
@@ -238,8 +241,10 @@ PAGES['/'] = () => `
 
 <!-- assurance / what you can count on -->
 <section class="section-tint">
+  <span class="bg-blob" style="width:220px;height:220px;top:30px;left:-40px"></span>
+  <span class="bg-dots" style="bottom:30px;right:30px"></span>
   <div class="wrap">
-    <div class="sec-otter"><img src="assets/otter_presenter.webp" alt=""><div class="sec-head" style="margin-bottom:0"><p class="eyebrow">What You Can Count On</p><h2 style="margin-bottom:0">Comfortable, clear, and done right</h2></div></div>
+    <div class="sec-otter" style="justify-content:flex-start;max-width:720px;margin-left:auto;margin-right:auto"><img src="assets/otter_presenter.webp" alt=""><div class="sec-head" style="margin-bottom:0;text-align:left"><p class="eyebrow">What You Can Count On</p><h2 style="margin-bottom:0">Comfortable, clear, and done right</h2></div></div>
     <div class="assure-row" style="margin-top:34px">
       <div class="assure"><div class="ic">${I.tag}</div><h3>Upfront Pricing</h3><p>You see the options and the cost before any work begins — no surprises on the invoice.</p></div>
       <div class="assure"><div class="ic">${I.badge}</div><h3>Workmanship We Stand Behind</h3><p>If something comes up on a job, we take ownership and handle the next steps.</p></div>

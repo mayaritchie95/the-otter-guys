@@ -386,36 +386,70 @@ section{padding:72px 0}
 }
 
 /* ============================================================
-   MORE MASCOT — tasteful otter placements
+   MORE MASCOT + BACKGROUND DESIGN + SPACING
    ============================================================ */
-/* footer mascot mark */
-.footer-otter{position:relative}
-.footer-otter{overflow:hidden}
-.footer-otter .fo{position:absolute;right:16px;bottom:-14px;width:104px;opacity:.92;pointer-events:none}
-.site-footer .footer-bottom{position:relative;z-index:2}
+
+/* ---- decorative background motifs (used sparingly) ---- */
+.bg-dots{position:absolute;width:150px;height:150px;z-index:0;pointer-events:none;opacity:.5;
+  background-image:radial-gradient(var(--purple-tint-2) 2.2px, transparent 2.3px);
+  background-size:18px 18px}
+.bg-ring{position:absolute;z-index:0;pointer-events:none;border-radius:50%;
+  border:2px solid var(--purple-tint-2);opacity:.6}
+.bg-blob{position:absolute;z-index:0;pointer-events:none;border-radius:46% 54% 55% 45%/52% 44% 56% 48%;
+  background:var(--purple-tint);opacity:.6}
+section{position:relative}
+section .wrap{position:relative;z-index:1}
+html,body{overflow-x:clip}
+/* sections that carry decorative background motifs clip them */
+.section-tint,.shapes-band,.page-hero{overflow:hidden}
+
+/* soft tinted sections get a touch more life */
+.section-tint{background:linear-gradient(180deg,#fff 0%,var(--cream) 40%,var(--cream) 100%)}
+
+/* ---- footer mascot: IN FRONT, left side, facing the columns, never on text ---- */
+.site-footer{position:relative;overflow:hidden;padding-left:0}
+.footer-otter .fo{position:absolute;left:20px;bottom:0;width:112px;z-index:3;
+  opacity:1;pointer-events:none;filter:drop-shadow(0 10px 16px rgba(0,0,0,.28))}
+.site-footer .wrap{position:relative;z-index:2}
+/* give the footer columns AND the bottom row room so the otter never overlaps text */
+@media(min-width:861px){
+  .site-footer .footer-grid{padding-left:150px}
+  .site-footer .footer-bottom{padding-left:150px}
+}
 @media(max-width:860px){.footer-otter .fo{display:none}}
 
-/* small otter beside a section heading */
-.sec-otter{display:flex;align-items:center;gap:20px;justify-content:center;margin-bottom:10px}
-.sec-otter img{width:72px;height:auto;flex:0 0 auto}
-.sec-otter.left{justify-content:flex-start}
+/* ---- small otter beside a section heading (faces the text) ---- */
+.sec-otter{display:flex;align-items:center;gap:26px;justify-content:center;margin-bottom:30px}
+.sec-otter img{width:92px;height:auto;flex:0 0 auto;filter:drop-shadow(0 10px 16px rgba(60,25,75,.16))}
+.sec-otter .sec-head{text-align:left}
+@media(max-width:620px){.sec-otter{flex-direction:column;gap:12px}.sec-otter .sec-head{text-align:center}}
 
-/* approach band with presenter otter */
-.approach-wrap{display:grid;grid-template-columns:1fr 300px;gap:50px;align-items:center}
-.approach-wrap .otter-col{display:flex;justify-content:center}
-.approach-wrap .otter-col img{max-height:320px;filter:drop-shadow(0 18px 26px rgba(60,25,75,.18))}
-@media(max-width:860px){.approach-wrap{grid-template-columns:1fr}.approach-wrap .otter-col{display:none}}
+/* ---- shapes band otter: SOLID foreground figure, facing the text (left) ---- */
+.shapes-band{min-height:360px;display:flex;align-items:center}
+.shapes-band .band-otter{position:absolute;right:5%;bottom:0;width:300px;z-index:4;
+  opacity:1;pointer-events:none;filter:drop-shadow(0 18px 30px rgba(0,0,0,.3));
+  transform:scaleX(-1)}  /* flip so he faces LEFT toward the text */
+/* decorative accents inside the band */
+.shapes-band .b-dots{position:absolute;right:26%;top:16%;width:120px;height:120px;z-index:2;opacity:.5;
+  background-image:radial-gradient(rgba(255,255,255,.5) 2px,transparent 2.1px);background-size:17px 17px}
+.shapes-band .b-ring{position:absolute;right:8%;top:14%;width:90px;height:90px;border-radius:50%;
+  border:2px solid rgba(255,255,255,.35);z-index:2}
+@media(max-width:860px){.shapes-band .band-otter,.shapes-band .b-dots,.shapes-band .b-ring{display:none}}
 
-/* faint otter watermark in the shapes band */
-.shapes-band .band-otter{position:absolute;right:4%;bottom:-6%;width:300px;z-index:2;opacity:.16;
-  filter:grayscale(.2) brightness(1.4);pointer-events:none}
-@media(max-width:860px){.shapes-band .band-otter{display:none}}
-
-/* otter peeking at a card grid */
+/* ---- otter peeking at a card grid ---- */
 .peek-head{position:relative}
-.peek-head .peek{position:absolute;right:-6px;top:-78px;width:92px;z-index:2;pointer-events:none}
+.peek-head .peek{position:absolute;right:-6px;top:-86px;width:100px;z-index:2;pointer-events:none;
+  filter:drop-shadow(0 8px 14px rgba(60,25,75,.16))}
 @media(max-width:620px){.peek-head .peek{display:none}}
 
-/* form otter */
+/* ---- form otter ---- */
 .form-otter{text-align:center;margin-bottom:16px}
-.form-otter img{width:120px;margin:0 auto}
+.form-otter img{width:124px;margin:0 auto;filter:drop-shadow(0 10px 16px rgba(60,25,75,.16))}
+
+/* ---- more generous spacing throughout ---- */
+section{padding:92px 0}
+.sec-head{margin-bottom:54px}
+.assure-row{gap:28px}
+.assure{padding:34px 28px}
+.cards{gap:26px}
+@media(max-width:620px){section{padding:60px 0}.sec-head{margin-bottom:36px}}

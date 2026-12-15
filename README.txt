@@ -1,66 +1,28 @@
-THE OTTER GUYS PLUMBING & HEATING — WEBSITE
-============================================
+THE OTTER GUYS PLUMBING & HEATING - WEBSITE
 
-HOW TO VIEW
------------
-Unzip this folder and double-click index.html to open it in any browser.
-All pages work from that one file (navigation uses the # links at the top).
+VIEW       Open index.html. Every page is its own file, so each service can be found in search.
+PUBLISH    Upload everything except the _source folder and this README to the web host.
 
-HOW TO PUBLISH
---------------
-Upload the CONTENTS of this folder (index.html, styles.css, content.js,
-app.js and the /assets folder) to any web host, or drag the whole folder
-into Netlify / Vercel. index.html is the home page.
+CHANGE THE PURPLE
+  styles.css, line 4: --purple. The darker, lighter and pale shades all follow it.
+  #722C85 is proposed, pending Cody's review against the wrap proof.
 
-WHAT'S IN HERE
---------------
-index.html    Page shell, header/footer, LocalBusiness schema, mobile call bar
-styles.css    All styling (purple palette, layered-shapes band, layouts)
-content.js    Every page's content and copy
-app.js        Page navigation, FAQ accordions, form handler
-assets/       Logo and mascot images (WebP)
+CHANGE THE WORDING OR BRANDS
+  Headings, links, buttons, labels and captions are set in title case automatically by the build.
+  Edit _source/content.mjs, then run: node _source/build.mjs
+  Brand lists are at the top of that file. The brand lookup answers follow them.
 
-PAGES: Home, Services overview, Water Heaters, Boilers & In-Floor Heating,
-Water Treatment, General Plumbing, Garage Unit Heaters, Furnace Maintenance,
-About / Meet the Team, Service Areas, Blog, Request Service.
+BEFORE LAUNCH
+  1. Form: set FORM_ENDPOINT in app.js (Housecall Pro or a form service). Until then the form
+     tells visitors it was not sent and gives the phone number and email.
+  2. Hours: Monday to Friday, 8 am to 5 pm, copied from the current otterguys.ca. They match
+     the Google profile. They appear on contact.html and in the business data in _source/build.mjs.
+  3. Team: confirm the names and roles on about.html and add a photo of Chantel.
+  4. Blog: sample topics only. Move the existing posts over. The page is hidden from search until then
+     (remove noindex:1 from the blog entry in content.mjs).
+  5. Redirects from the current site: /services to services.html, /blog to blog.html, and each
+     existing post to its new address.
+  6. Submit sitemap.xml in Google Search Console after launch.
+  7. Privacy policy: the request form collects names, phone numbers, addresses and photos. Add a page.
 
-ALREADY LIVE / REAL
--------------------
-- Google rating: real 5.0 from 48 reviews, in the hero, reviews section,
-  trust strip and schema (aggregateRating). Stars + "read all reviews"
-  button link to your Google reviews page.
-- Review quotes: real reviews from Dennis Bowness, Jackie Breukel,
-  N. Malone and Jean Wilkening (lightly trimmed for length).
-- Founder story: reflects Cody's Red Deer apprenticeship and experience.
-- Headings, buttons, links and labels are set in title case.
-- The otter mascot appears throughout as a full-colour foreground figure,
-  always facing the text and never covering it: a different pose on each
-  page's hero, a footer mark, a figure in the feature band, and a touch
-  beside the contact details. Decorative dot-grids, rings and soft shapes
-  add background texture. Swap poses in content.js (assets/otter_*.webp).
-
-BEFORE LAUNCH — needs real info / wiring (see inline notes in the code)
-----------------------------------------------------------------------
-1. Request Service form: connect to Housecall Pro for scheduling, with
-   info@otterguys.ca as the notification / fallback. Mobile-test delivery.
-   (DEV NOTE comment is in content.js on the Contact page.)
-2. Guarantee: the "What You Can Count On" section can carry a specific
-   written guarantee (satisfaction / workmanship) once wording is set.
-3. Team: About page has placeholder profiles + "photo to come" for everyone
-   except Cody — add real names, photos and personal interests.
-4. Service-page case studies are labelled "A typical job" (illustrative,
-   not specific customers). Swap in real job stories/photos when ready.
-5. Blog: placeholder posts — migrate existing blog content, keep/redirect
-   useful URLs.
-6. Schema: LocalBusiness block in index.html <head> — add business hours.
-   FAQ pages already include FAQPage schema.
-7. Emergency/after-hours service and any financing options aren't mentioned
-   yet (no info provided) — easy to add if offered.
-8. Fonts: "Figtree" loads from Google Fonts (needs internet); falls back
-   cleanly to system fonts offline.
-
-NOTE: An alternative "editorial / calm" homepage layout was also mocked up
-for comparison (quieter, serif headlines, fewer icons). It is not in this
-package yet — say the word to roll that style across the whole site.
-
-Copy throughout is a first draft for Cody's review before publication.
+Font: Open Sans, included in assets under its open licence.

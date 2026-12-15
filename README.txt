@@ -4,7 +4,7 @@ VIEW       Open index.html. Every page is its own file, so each service can be f
 PUBLISH    Upload everything except the _source folder and this README to the web host.
 
 CHANGE THE PURPLE
-  styles.css, line 4: --purple. The darker, lighter and pale shades all follow it.
+  styles.css, near the top: --purple. The darker, lighter and pale shades all follow it.
   #722C85 is proposed, pending Cody's review against the wrap proof.
 
 CHANGE THE WORDING OR BRANDS
@@ -25,4 +25,4 @@ BEFORE LAUNCH
   6. Submit sitemap.xml in Google Search Console after launch.
   7. Privacy policy: the request form collects names, phone numbers, addresses and photos. Add a page.
 
-Font: Open Sans, included in assets under its open licence.
+Font: Manrope, included in assets under its open licence.

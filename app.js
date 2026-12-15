@@ -12,6 +12,9 @@
   dropBtn.addEventListener('click', () => dropBtn.setAttribute('aria-expanded', drop.classList.toggle('open')));
   document.addEventListener('keydown', e => { if (e.key === 'Escape') { drop.classList.remove('open'); dropBtn.setAttribute('aria-expanded', 'false'); } });
 
+  // Review arrows
+  document.querySelectorAll('[data-rail]').forEach(b => b.addEventListener('click', () => $('.rail', b.closest('.rail-w')).scrollBy({ left: b.dataset.rail * 388, behavior: 'smooth' })));
+
   // Brand lookup
   const key = s => s.toLowerCase().replace(/[^a-z0-9]/g, '');
   document.querySelectorAll('#brand').forEach(input => {

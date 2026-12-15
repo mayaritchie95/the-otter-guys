@@ -85,45 +85,60 @@ function aside(active){
 const PAGES = {};
 
 PAGES['/'] = () => `
-<section class="hero"><div class="wrap">
-  <div class="hero-grid">
+<section class="hero-dark">
+  <span class="hfacet h1"></span><span class="hfacet h2"></span><span class="hfacet h3"></span>
+  <span class="hdots"></span>
+  <span class="hring" style="width:110px;height:110px;top:80px;right:36%"></span>
+  <span class="hring" style="width:48px;height:48px;top:150px;left:300px"></span>
+  <img class="hero-otter-dark" src="assets/mascot.webp" alt="">
+  <div class="wrap">
+  <div class="hero-dark-grid">
     <div class="hero-copy">
       <p class="eyebrow">Red Deer Plumbing, Heating &amp; Water Treatment</p>
-      <a class="hero-rating" href="https://share.google/RCz1v8NP74k80eDqU" target="_blank" rel="noopener" style="text-decoration:none">
+      <div class="hero-dark-rating">
         <span class="stars">${stars}</span>
-        <span class="count"><b style="color:var(--ink)">5.0</b> from 48 Google reviews</span>
-        <span class="gbadge"><b>G</b> Google</span>
-      </a>
-      <h1>Thorough work and a better experience, right in your <span>home</span>.</h1>
-      <p class="lead">From water heaters and boilers to in-floor heating and water treatment, we listen first, explain what we find, and make sure you feel comfortable having us in your home.</p>
-      <div class="hero-ctas">
-        <a href="tel:4038726378" class="btn btn-primary btn-lg">${I.phone} Call 403-872-6378</a>
-        <a href="#/contact" class="btn btn-ghost btn-lg">Request Service ${I.arrow}</a>
+        <a href="https://share.google/RCz1v8NP74k80eDqU" target="_blank" rel="noopener"><b style="color:#fff">5.0</b> from 48 Google reviews</a>
       </div>
-      <div class="hero-assure">
-        <span>${I.check} Options &amp; pricing up front</span>
-        <span>${I.check} We explain your equipment</span>
-        <span>${I.check} Local, approachable technicians</span>
+      <h1>Thorough work, done <em>properly</em> — right in your home.</h1>
+      <p class="lead">Water heaters, boilers, in-floor heating and water treatment — we listen first, explain what we find, and make sure you feel comfortable having us in your home.</p>
+      <div class="hero-dark-ctas">
+        <a href="tel:4038726378" class="btn btn-primary btn-lg">${I.phone} Call 403-872-6378</a>
+        <a href="#/contact" class="btn btn-outline-light btn-lg">Request Service ${I.arrow}</a>
+      </div>
+      <div class="hero-stats">
+        <div class="st"><b>5.0★</b><span>48 Google reviews</span></div>
+        <div class="st"><b>Local</b><span>Red Deer apprenticed</span></div>
+        <div class="st"><b>Upfront</b><span>pricing, every time</span></div>
       </div>
     </div>
-    <div class="hero-media">
-      <div class="hero-blob"></div>
-      <img class="otter flip" src="assets/mascot.webp" alt="The Otter Guys mascot holding a wrench">
+    <div class="hero-form">
+      <form class="lead-card" onsubmit="return otterSubmit(event)">
+        <span class="pill-top">✦ Free to ask · no obligation</span>
+        <h3>Need service or a quote?</h3>
+        <p class="sub">Tell us a bit about your home and our office will follow up with honest options — no pressure.</p>
+        <div class="field"><input required type="text" placeholder="Your name"></div>
+        <div class="field"><input required type="tel" placeholder="Phone number"></div>
+        <div class="field">
+          <select required><option value="">Town or neighbourhood</option>
+            <option>Red Deer</option><option>Sylvan Lake</option><option>Penhold</option>
+            <option>Blackfalds</option><option>Lacombe</option><option>Nearby — please confirm</option></select>
+        </div>
+        <div class="field">
+          <select required><option value="">What do you need?</option>
+            <option>Water heater (tank or tankless)</option><option>Boiler / in-floor heating</option>
+            <option>Water treatment</option><option>General plumbing</option>
+            <option>Garage unit heater</option><option>Furnace maintenance</option><option>Something else</option></select>
+        </div>
+        <button class="btn btn-primary btn-lg" type="submit">Request Service ${I.arrow}</button>
+        <div class="foot"><span class="dot"></span> Goes to our office — we'll confirm visit type, fee &amp; timing.</div>
+      </form>
     </div>
   </div>
 </div></section>
 
-<!-- Trust strip -->
-<div class="trust-strip"><div class="wrap">
-  <span class="item">${I.badge} 5.0 ★ · 48 Google reviews</span>
-  <span class="item">${I.pin} Red Deer apprenticed &amp; locally owned</span>
-  <span class="item">${I.tag} Upfront Pricing before work begins</span>
-  <span class="item">${I.heart} We treat your home like our own</span>
-</div></div>
-
 <!-- Brands We Service strip -->
 <div class="brands-strip"><div class="wrap">
-  <div class="label">Brands we install &amp; service</div>
+  <div class="label">All makes &amp; models — Bradford White &amp; Navien first choice for installs</div>
   <div class="names">
     <span class="key">Bradford White</span><span class="key">Navien</span><span>Rheem</span>
     <span>A.&nbsp;O. Smith</span><span>Rinnai</span><span>Viessmann</span><span>Lochinvar</span>
@@ -145,54 +160,57 @@ PAGES['/'] = () => `
   </div>
 </section>
 
-<!-- Priority service links -->
-<section class="section-tint">
-  <span class="bg-dots" style="top:40px;left:24px"></span>
-  <span class="bg-ring" style="width:120px;height:120px;top:60px;right:40px"></span>
+<!-- Priority services as bold colour-block cards -->
+<section>
   <div class="wrap">
-    <div class="sec-head">
-      <p class="eyebrow">What We Do</p>
-      <h2>Equipment Work Is Our Specialty</h2>
-      <p class="lead mx-auto center">Water heaters, boilers and in-floor heating, and water treatment are where we spend most of our time — and where homeowners tell us the difference shows.</p>
+    <div class="head-2col">
+      <div>
+        <p class="eyebrow">What We Do</p>
+        <h2>Equipment work, done <em>properly</em>.</h2>
+      </div>
+      <p class="support">Water heaters, boilers and in-floor heating, and water treatment are where we spend most of our time — handled by someone who explains the options and gets it right the first time.</p>
     </div>
-    <div class="cards">
-      <a class="card feature" href="#/water-heaters">
-        <div class="ic">${I.tank}</div>
+    <div class="svc-blocks">
+      <a class="svc-block fill-deep" href="#/water-heaters">
+        <div class="bi">${I.tank}</div>
         <h3>Water Heaters</h3>
-        <p>Tank and tankless repair, maintenance and replacement — including older tanks many shops won't touch.</p>
-        <span class="more">Tank &amp; Tankless ${I.arrow}</span>
+        <p>Tank &amp; tankless — repair, maintenance and replacement.</p>
+        <ul><li>No-hot-water diagnostics</li><li>Tank &amp; tankless replacement</li><li>Older &amp; off-brand tanks</li><li>Maintenance &amp; descaling</li></ul>
+        <span class="more">Tank &amp; tankless ${I.arrow}</span>
       </a>
-      <a class="card feature" href="#/boilers">
-        <div class="ic">${I.radiator}</div>
-        <h3>Boilers &amp; In-Floor Heating</h3>
-        <p>Hydronic and radiant in-floor heating diagnostics, maintenance and installation that keeps the whole house warm.</p>
-        <span class="more">Boilers &amp; Hydronic ${I.arrow}</span>
+      <a class="svc-block fill-bright" href="#/boilers">
+        <div class="bi">${I.radiator}</div>
+        <h3>Boilers &amp; In-Floor</h3>
+        <p>Hydronic and radiant heat that keeps the whole house warm.</p>
+        <ul><li>Boiler repair &amp; no-heat calls</li><li>In-floor cold-zone diagnostics</li><li>Maintenance &amp; tune-ups</li><li>New installs &amp; replacement</li></ul>
+        <span class="more">Boilers &amp; hydronic ${I.arrow}</span>
       </a>
-      <a class="card feature" href="#/water-treatment">
-        <div class="ic">${I.filter}</div>
+      <a class="svc-block fill-white" href="#/water-treatment">
+        <div class="bi">${I.filter}</div>
         <h3>Water Treatment</h3>
-        <p>Softeners, reverse osmosis and filtration — better water for drinking, bathing and your equipment.</p>
-        <span class="more">Softeners, RO &amp; Filtration ${I.arrow}</span>
+        <p>Better water for drinking, bathing and your equipment.</p>
+        <ul><li>Water softeners</li><li>Reverse osmosis</li><li>Whole-home filtration</li><li>Service on existing systems</li></ul>
+        <span class="more">Softeners, RO &amp; filtration ${I.arrow}</span>
       </a>
     </div>
-    <div class="cards" style="margin-top:22px">
-      <a class="card" href="#/plumbing">
-        <div class="ic">${I.wrench}</div>
+    <div class="svc-blocks" style="margin-top:22px">
+      <a class="svc-block fill-white" href="#/plumbing">
+        <div class="bi">${I.wrench}</div>
         <h3>General Plumbing</h3>
-        <p>Repairs and fixture replacements, handled with the same care as the bigger jobs.</p>
-        <span class="more">Plumbing Repairs ${I.arrow}</span>
+        <p>Repairs and fixtures, handled with the same care as the big jobs.</p>
+        <span class="more">Plumbing repairs ${I.arrow}</span>
       </a>
-      <a class="card" href="#/garage-heaters">
-        <div class="ic">${I.shop}</div>
+      <a class="svc-block fill-white" href="#/garage-heaters">
+        <div class="bi">${I.shop}</div>
         <h3>Garage Unit Heaters</h3>
-        <p>Install and service for garage and shop heaters so your space is comfortable year-round.</p>
-        <span class="more">Garage &amp; Shop Heat ${I.arrow}</span>
+        <p>Install and service for garage and shop heaters, year-round.</p>
+        <span class="more">Garage &amp; shop heat ${I.arrow}</span>
       </a>
-      <a class="card" href="#/furnace">
-        <div class="ic">${I.flame}</div>
+      <a class="svc-block fill-white" href="#/furnace">
+        <div class="bi">${I.flame}</div>
         <h3>Furnace Maintenance</h3>
-        <p>Annual maintenance, troubleshooting and general repairs to keep your furnace running right.</p>
-        <span class="more">Service &amp; Troubleshooting ${I.arrow}</span>
+        <p>Annual maintenance, troubleshooting and general repairs.</p>
+        <span class="more">Service &amp; troubleshooting ${I.arrow}</span>
       </a>
     </div>
   </div>
